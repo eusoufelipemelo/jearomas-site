@@ -39,7 +39,7 @@ export default function PrivacyPage() {
       <p>
         O servidor de hospedagem registra dados técnicos de acesso, como endereço IP, data e hora, página visitada e tipo de navegador, para manter o site
         funcionando e seguro. Nos artigos do blog, a plataforma de conteúdo (OutBox CMS) conta as leituras usando dados técnicos da conexão, apenas para evitar
-        contagem repetida, sem identificar você pelo nome.
+        contagem repetida, sem identificar você pelo nome. A mesma plataforma conta, de forma agregada, de onde as visitas chegam (por exemplo, uma busca no Google) e quantos cliques há nos botões de contato, como WhatsApp, telefone e rota. Esses números não guardam o seu IP nem identificam você.
       </p>
       <p>
         O site não usa cookies de publicidade nem ferramentas de rastreamento de terceiros. Veja os detalhes na{" "}

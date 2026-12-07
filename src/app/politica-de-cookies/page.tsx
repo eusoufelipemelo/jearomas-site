@@ -31,6 +31,9 @@ export default function CookiesPage() {
           <strong>Contagem de leituras do blog</strong>: ao abrir um artigo, o navegador avisa a plataforma de conteúdo (OutBox CMS) que houve uma leitura. Não
           grava cookies e não identifica você pelo nome.
         </li>
+        <li>
+          <strong>obx_placar</strong>: guarda, só enquanto a aba estiver aberta, de onde você chegou ao site (por exemplo, uma busca no Google), para a contagem agregada de visitas e contatos. Some quando você fecha a aba e não identifica você.
+        </li>
       </ul>
 
       <h2>3. Serviços externos</h2>
